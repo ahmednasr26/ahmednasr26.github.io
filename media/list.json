@@ -1,0 +1,130 @@
+[
+ {
+  "name": "Showreel 2026",
+  "slug": "showreel-2026",
+  "vertical": true,
+  "seconds": 45,
+  "group": "1 - Main page",
+  "mb": 12.4
+ },
+ {
+  "name": "Atyab Al Noman - F2",
+  "slug": "atyab-al-noman-f2",
+  "vertical": true,
+  "seconds": 20,
+  "group": "2 - into ai",
+  "mb": 2.4
+ },
+ {
+  "name": "Atyab Al Noman - My Story",
+  "slug": "atyab-al-noman-my-story",
+  "vertical": true,
+  "seconds": 21,
+  "group": "2 - into ai",
+  "mb": 2.6
+ },
+ {
+  "name": "Azir Flower - Hair Oil",
+  "slug": "azir-flower-hair-oil",
+  "vertical": true,
+  "seconds": 33,
+  "group": "2 - into ai",
+  "mb": 3.2
+ },
+ {
+  "name": "Forsah.com - Online Store",
+  "slug": "forsah-com-online-store",
+  "vertical": true,
+  "seconds": 22,
+  "group": "2 - into ai",
+  "mb": 2.7
+ },
+ {
+  "name": "Lusario - Matcha",
+  "slug": "lusario-matcha",
+  "vertical": true,
+  "seconds": 28,
+  "group": "2 - into ai",
+  "mb": 6.2
+ },
+ {
+  "name": "Makeen - Packages",
+  "slug": "makeen-packages",
+  "vertical": true,
+  "seconds": 41,
+  "group": "2 - into ai",
+  "mb": 6.4
+ },
+ {
+  "name": "Moharb - Game Trailer",
+  "slug": "moharb-game-trailer",
+  "vertical": false,
+  "seconds": 49,
+  "group": "2 - into ai",
+  "mb": 9.7
+ },
+ {
+  "name": "Najdi Scents - Saffron & Oud",
+  "slug": "najdi-scents-saffron-oud",
+  "vertical": true,
+  "seconds": 12,
+  "group": "2 - into ai",
+  "mb": 1.8
+ },
+ {
+  "name": "Najdi Scents - Tra Volta",
+  "slug": "najdi-scents-tra-volta",
+  "vertical": true,
+  "seconds": 14,
+  "group": "2 - into ai",
+  "mb": 2.0
+ },
+ {
+  "name": "Rise - Gaming Store",
+  "slug": "rise-gaming-store",
+  "vertical": true,
+  "seconds": 28,
+  "group": "2 - into ai",
+  "mb": 3.3
+ },
+ {
+  "name": "Thil Aljazeera - Hyundai Accent",
+  "slug": "thil-aljazeera-hyundai-accent",
+  "vertical": true,
+  "seconds": 25,
+  "group": "2 - into ai",
+  "mb": 4.5
+ },
+ {
+  "name": "Three Pillars - Teaser",
+  "slug": "three-pillars-teaser",
+  "vertical": true,
+  "seconds": 26,
+  "group": "2 - into ai",
+  "mb": 5.1
+ },
+ {
+  "name": "Escape Puzzle - Hanna",
+  "slug": "escape-puzzle-hanna",
+  "vertical": true,
+  "seconds": 32,
+  "group": "3 - into from scratch",
+  "mb": 6.4
+ },
+ {
+  "name": "My Doctor - Call Center",
+  "slug": "my-doctor-call-center",
+  "vertical": true,
+  "seconds": 24,
+  "group": "3 - into from scratch",
+  "mb": 1.7
+ },
+ {
+  "name": "Quartets - English in 15 Minutes",
+  "slug": "quartets-english-in-15-minutes",
+  "vertical": true,
+  "seconds": 38,
+  "group": "3 - into from scratch",
+  "mb": 5.8
+ }
+]
