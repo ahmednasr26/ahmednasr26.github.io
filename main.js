@@ -7,15 +7,15 @@ const CONTACT = {
 
 /* ===== Work list (files in /media) ===== */
 const WORK = [
+  { slug: "moharb-game-trailer", brand: "Moharb", title: "Game Trailer", meta: "Gaming · Trailer", type: "ai", wide: true },
+  { slug: "thil-aljazeera-hyundai-accent", brand: "Thil Aljazeera", title: "Hyundai Accent", meta: "Automotive · AI film", type: "ai" },
+  { slug: "three-pillars-teaser", brand: "Three Pillars", title: "Teaser", meta: "Business · AI film", type: "ai" },
   { slug: "najdi-scents-tra-volta", brand: "Najdi Scents", title: "Tra Volta", meta: "Perfume · AI film", type: "ai" },
   { slug: "atyab-al-noman-my-story", brand: "Atyab Al Noman", title: "My Story", meta: "Perfume · Brand film", type: "ai" },
   { slug: "lusario-matcha", brand: "Lusario", title: "Matcha", meta: "Food & drink · AI film", type: "ai" },
-  { slug: "thil-aljazeera-hyundai-accent", brand: "Thil Aljazeera", title: "Hyundai Accent", meta: "Automotive · AI film", type: "ai" },
-  { slug: "moharb-game-trailer", brand: "Moharb", title: "Game Trailer", meta: "Gaming · Trailer", type: "ai", wide: true },
   { slug: "rise-gaming-store", brand: "Rise", title: "Gaming Store", meta: "Retail · AI film", type: "ai" },
   { slug: "makeen-packages", brand: "Makeen", title: "Packages", meta: "Brand film", type: "ai" },
   { slug: "forsah-com-online-store", brand: "Forsah.com", title: "Online Store", meta: "E-commerce · AI film", type: "ai" },
-  { slug: "three-pillars-teaser", brand: "Three Pillars", title: "Teaser", meta: "Teaser · AI film", type: "ai" },
   { slug: "atyab-al-noman-f2", brand: "Atyab Al Noman", title: "F2", meta: "Perfume · AI film", type: "ai" },
   { slug: "my-doctor-call-center", brand: "My Doctor", title: "Call Center", meta: "Healthcare · Motion design", type: "motion" },
   { slug: "hawk-agency-brand-film", brand: "Hawk Agency", title: "Brand Film", meta: "Agency · AI film", type: "ai", wide: true },
